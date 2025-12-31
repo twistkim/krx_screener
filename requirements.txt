@@ -1,0 +1,14 @@
+# packaging / build utils (pykrx가 pkg_resources를 사용)
+setuptools
+wheel
+
+fastapi
+uvicorn[standard]
+jinja2
+pydantic-settings
+
+sqlalchemy[asyncio]
+asyncmy
+
+pandas
+pykrx
